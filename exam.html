@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Torres App Landing Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+          *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+          }   
+          body{
+           background-color:#ffffff; 
+              overflow-x: hidden;
+          }   
+          .hero-section{
+              background-color: #232d3b;
+              color: white;
+              padding: 40px 10% 180px 10%;
+              position: relative;
+              clip-path: polygon(0 0, 100% 0, 100% 80%, 0% 100%);
+          }
+          nav{
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+          }
+            .logo{
+                font-size: 24px;
+                font-weight: 800;
+                letter-spacing: 2px;
+            }
+            .nav-links{
+                display:flex;
+                list-style: none;
+            }
+            .nav-links li{
+                margin-left: 20px;
+            }
+            .nav-links a{
+                color: #ccc;
+                text-decoration: none;
+                font-size: 13px;
+                text-transform: uppercase;
+            }
+            .download-btn-nav{
+                background-color: #8bc34a;
+                color: white !important;
+                padding: 8px 15px;
+                border-radius: 4px;
+            }
+            .hero-container{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-top: 100px;
+            }
+            .hero-text{
+                flex: 1;
+                max-width: 500px;
+            }
+            .herro-text h1{
+                font-size: 50px;
+                margin-bottom: 20px;
+                line-height: 1.1;
+            }
+            .green-text{
+                color: #8bc34a;
+            }
+            .hero-text p{
+                color: #bdc3c7;
+                margin-bottom: 30px;
+                line-height: 1.6;
+            }
+            .btn{
+                padding: 12px 30px;
+                border: none;
+                border-radius: 4px;
+                font-weight: bold;
+                cursor: pointer;
+                margin-right: 15px;
+                transition: 0.3s;
+            }
+            .btn-green{background-color: #8bc34a;color: white;}
+            .btn-white{background-color:white ;color:#333 ;}
+            .hero-image{
+                flex: 1;
+                display: flex;
+                justify-content: flex-end;
+            }
+            .phone{
+                font-weight: 260;
+                height: 520px;
+                background: #fff;
+                border: 10px solid #f1f1f1;
+                border-radius: 40px;
+                position: relative;
+                box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+                overflow: hidden;
+                color: #333;
+            }
+            .phone-screen{
+                padding: 20px;
+                text-align: center;
+            }
+            .profile-img{
+                width: 80px;
+                height: 80px;
+                border-radius: 50%;
+                background: #ddd;
+                margin: 20px auto 10px;
+                background-image: url(./Снимок\ экрана\ \(3\)\ \(2\)\ \(1\)\ \(1\).png);
+                background-size: cover;
+            }
+            .stats-container{
+                display: flex;
+                justify-content: center;
+                margin-top: -100px;
+                position: relative;
+                z-index: 100;
+            }
+            .stat-circle{
+                width: 110px;
+                height: 110px;
+                background-color: #8bc34a;
+                color: white;
+                border-radius: 50%;
+                border: 6px solid white;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                margin: 0 15px;
+                font-size: 14px;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            }
+            .stat-circle i{
+                font-size: 20px;
+                margin-bottom: 5px;
+            }
+            .abaut-section{
+                padding: 10px 10%;
+                text-align: center;
+                background-color: white;
+            }
+            .abaut-section h2{
+                font-size: 32px;
+                margin-bottom: 20px;
+            }
+            .feature {
+                display: flex;
+                justify-content: space-between;
+                padding:  50px 10%;
+                background-color: #f4f7f6;
+                clip-path: polygon(0 15%,100% 0,100% 100%,0 100%);
+                margin: 50px;
+            }
+            .feature-box{
+                text-align: center;
+                max-width: 250px;
+                padding: 40px 20px;
+            }
+            .feature-icon{
+            width: 60px;
+            height: 60px;
+            background: #8bc34a;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 20px;
+            font-size: 24px;
+            }
+            
+    </style>
+</head>
+<body>
+    <header class="hero-section">
+        <nav>
+            <div class="logo">TORRES</div>
+            <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Reviews</a></li>
+            <li><a href="#" class="download-btn-nav">Download</a></li>
+            </ul>
+        </nav>
+        <div class="hero-text">
+            <h1>Awesome <br><span class="green-text">APNEW</span>MOBILE APP</h1>
+            <P>Ushbu ilova interfeysi va funksiyalari bilan sizning hayotingizni yengillashtiradi.Hozirgi kunda 100 mingdan ortiq foydalanuvchiga ega.</P>
+            <div class="hero-btns">
+                <button class="btn btn-green">DOWNLOAD</button>
+                <button class="btn btn-white">LEARN MORE</button>
+            </div>
+        </div>
+        <div class="phone-image">
+            <div class="phone">
+                <div class="hero-screen">
+                    <div class="profile-img"></div>
+                    <h4>MS NEWAZ</h4>
+                    <p style="font-size: 12px; color: #888;">UI Designer</p>
+                    <hr style="margin: 15px 0; border: 0; border-top: 1px solid #eee;">
+                    <div style="background: #8bc34a; color: white; padding: 10px; border-radius: 5px; font-size: 10px;">
+                        SETTINGS | MY CART | CHAT
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="stats-container">
+        <div class="stat-circle">
+            <i class="fab fa-apple"></i>
+            <span>IOS</span>
+            102K+ Users
+        </div>
+        <div class="stat-circle" style="transform: translateY(30px);">
+             <i class="fas fa-download"></i>
+            <span>DOWNLOAD</span>
+            <strong>102k</strong>
+        </div>
+        <div class="stat-circle">
+            <i class="fas fa-users"></i>
+            <span>ANDROID</span>
+            <strong>102K</strong>
+        </div>
+    </section>
+    <section class="abaut-section">
+        <h2>ABOUT <span class="green-text">APNEW</span></h2>
+        <p style="max-width: 700px; margin: 0 auto; color: #777;">
+            Bu bo'limda ilova haqida batafsil ma'lumot beriladi. Lorem Ipsum matnlari o'rniga o'zingizning kontentingizni joylashtirishingiz mumkin.
+        </p>
+    </section>
+    <section class="feature">
+       <div class="feature-box">
+        <div class="feature-icon"><i class="fa fa-cog"></i></div>
+        <h3>Easy To Customize</h3>
+        <p style="font-size: 14px; color: #666; margin-top: 10px ;">Dizaynni oziga moslashtirish oson va qulay</p>
+       </div>
+       <div class="feature-box">
+        <div class="feature-icon"><i class="fa fa-heart"></i></div>
+        <h3>User Friendly</h3>
+        <p style="font-size: 14px; color: #666; margin-top: 10px ;">Foydalanuvchilar uchun sodda va tushunarli interfeys</p>
+       </div>
+       <div class="feature-box">
+        <div class="feature-icon"><i class="fa fa-clock"></i></div>
+        <h3>24/7</h3>
+<p style="font-size: 14px; color: #666; margin-top: 10px;">Bizning jamoa har doim yordamga tayyor.</p>
+       </div>
+    </section>
+</body>
+</html>
